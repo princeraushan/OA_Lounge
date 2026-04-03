@@ -34,8 +34,7 @@ OaDiscussion is a platform designed for discussing Online Assessments (OAs), cod
 ### 🔐 Login Page
 ![Login Page](assets/3.png)
 
-### 📝 Create Post
-![Create Post](assets/create-post.png)
+
 
 > ⚠️ Make sure your image names match exactly (case-sensitive)
 
